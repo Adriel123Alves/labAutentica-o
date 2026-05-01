@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Login</title>
+        <link rel="stylesheet" href="./Index.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Login</h2>
+    <form action="/login" method="POST">
+        <!-- Campos de Credenciais -->
+        <div class="field">
+            <label for="usuario">Usuário</label>
+            <input type="text" id="usuario" name="usuario" required>
+        </div>
+
+        <div class="field">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" name="senha" required>
+        </div>
+
+        <!-- Escolha entre 3 opções -->
+        <div class="field">
+            <label for="criptografia">Tipo de Criptografia</label>
+            <select id="criptografia" name="criptografia">
+                <option value="1">Criptografia: </option>
+                <option value="2">Criptografia: </option>
+                <option value="3">Criptografia: </option>
+            </select>
+        </div>
+
+        <button type="submit">Entrar</button>
+    </form>
+</div>
+
+</body>
+</html>
